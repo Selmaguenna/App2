@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🌸 Sparkle Dream Palace ✨💖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Sparkle Canvas Background -->
+<canvas id="sparkleCanvas"></canvas>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader">
+  <div class="preloader-content">
+    <div class="preloader-bear">🧸</div>
+    <div class="preloader-sparkles">
+      <span>✨</span><span>💖</span><span>🌟</span><span>🎀</span><span>✨</span>
+    </div>
+    <div class="preloader-text">Loading magic...</div>
+    <div class="preloader-progress">
+      <div class="preloader-fill"></div>
+    </div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <span class="logo-icon">🌸</span>
+      <span class="logo-text">Sparkle Palace</span>
+      <span class="logo-icon">🎀</span>
+    </div>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active">
+        <span class="nav-icon">🏠</span> Home
+      </a>
+      <a href="#about" class="nav-link">
+        <span class="nav-icon">💝</span> About
+      </a>
+      <a href="#collection" class="nav-link">
+        <span class="nav-icon">🧁</span> Collection
+      </a>
+      <a href="#gallery" class="nav-link">
+        <span class="nav-icon">📸</span> Gallery
+      </a>
+      <a href="#diary" class="nav-link">
+        <span class="nav-icon">📔</span> Diary
+      </a>
+      <a href="#contact" class="nav-link">
+        <span class="nav-icon">💌</span> Contact
+      </a>
+    </div>
+    <div class="nav-hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="nav-ribbon"></div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+  <div class="hero-clouds">
+    <div class="cloud cloud-1">☁️</div>
+    <div class="cloud cloud-2">☁️</div>
+    <div class="cloud cloud-3">☁️</div>
+    <div class="cloud cloud-4">☁️</div>
+    <div class="cloud cloud-5">☁️</div>
+  </div>
+  <div class="hero-sparkles-container" id="heroSparkles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="badge-star">⭐</span> Welcome to my dreamy world <span class="badge-star">⭐</span>
+    </div>
+    <div class="hero-title-wrap">
+      <h1 class="hero-title">
+        <span class="title-line">✦ Welcome to ✦</span>
+        <span class="title-main">Sparkle Dream</span>
+        <span class="title-sub">Palace</span>
+      </h1>
+      <div class="hero-ribbon-left">🎀</div>
+      <div class="hero-ribbon-right">🎀</div>
+    </div>
+    <p class="hero-desc">
+      A magical wonderland filled with sweetness, sparkles, and adorable dreams ✨🩷
+    </p>
+    <div class="hero-buttons">
+      <button class="btn btn-macaron btn-pink">
+        <span class="btn-icon">🌸</span> Explore Magic
+        <span class="btn-sparkle">✨</span>
+      </button>
+      <button class="btn btn-macaron btn-lavender">
+        <span class="btn-icon">💌</span> Say Hello
+        <span class="btn-sparkle">💖</span>
+      </button>
+    </div>
+    <div class="hero-mascots">
+      <div class="mascot mascot-bear">🧸</div>
+      <div class="mascot mascot-bunny">🐰</div>
+      <div class="mascot mascot-cat">🐱</div>
+      <div class="mascot mascot-puppy">🐶</div>
+    </div>
+  </div>
+  <div class="hero-scallop"></div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+  <div class="section-header">
+    <div class="section-ribbon">
+      <span class="ribbon-end">🎀</span>
+      <h2 class="section-title">About the Magic</h2>
+      <span class="ribbon-end">🎀</span>
+    </div>
+    <p class="section-subtitle">✧ A little sprinkle of sweetness about us ✧</p>
+    <div class="section-divider">
+      <span>♥</span><span>‧</span><span>♥</span><span>‧</span><span>♥</span>
+    </div>
+  </div>
+  <div class="about-grid">
+    <div class="about-card glass-card">
+      <div class="card-icon-wrap">
+        <div class="card-icon">🌸</div>
+      </div>
+      <h3>Kawaii Dreams</h3>
+      <p>We believe every day should be filled with sparkles, soft pastels, and adorable moments that make your heart flutter with joy.</p>
+      <div class="card-bow">🎀</div>
+    </div>
+    <div class="about-card glass-card">
+      <div class="card-icon-wrap">
+        <div class="card-icon">🧁</div>
+      </div>
+      <h3>Sweet Treats</h3>
+      <p>Life is sweeter with cupcakes, strawberry milk, and macarons. We curate the cutest aesthetic treasures just for you!</p>
+      <div class="card-bow">🎀</div>
+    </div>
+    <div class="about-card glass-card">
+      <div class="card-icon-wrap">
+        <div class="card-icon">💖</div>
+      </div>
+      <h3>Magical Vibes</h3>
+      <p>Channeling pure magical girl energy with ribbons, hearts, and sparkly transformations that make everyday feel enchanting.</p>
+      <div class="card-bow">🎀</div>
+    </div>
+  </div>
+  <div class="about-decor">
+    <div class="decor-strawberry">🍓</div>
+    <div class="decor-cupcake">🧁</div>
+    <div class="decor-cherry">🍒</div>
+  </div>
+  <div class="scallop-border"></div>
+</section>
+
+<!-- Collection Section -->
+<section class="collection" id="collection">
+  <div class="section-header">
+    <div class="section-ribbon">
+      <span class="ribbon-end">🎀</span>
+      <h2 class="section-title">Sparkle Collection</h2>
+      <span class="ribbon-end">🎀</span>
+    </div>
+    <p class="section-subtitle">✧ Handpicked treasures from our dreamy boutique ✧</p>
+    <div class="section-divider">
+      <span>♥</span><span>‧</span><span>♥</span><span>‧</span><span>♥</span>
+    </div>
+  </div>
+  <div class="collection-grid">
+    <div class="collection-item">
+      <div class="item-inner glass-card">
+        <div class="item-image">
+          <div class="item-placeholder">
+            <span class="item-emoji">🧸</span>
+            <div class="item-sparkle s1">✨</div>
+            <div class="item-sparkle s2">💫</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <h4>Plushie Paradise</h4>
+          <p>Adorable teddy bears &amp; bunny friends</p>
+          <button class="btn btn-heart">♥ Adopt Me</button>
+        </div>
+        <div class="item-tag">NEW</div>
+      </div>
+    </div>
+    <div class="collection-item">
+      <div class="item-inner glass-card">
+        <div class="item-image">
+          <div class="item-placeholder">
+            <span class="item-emoji">🎀</span>
+            <div class="item-sparkle s1">✨</div>
+            <div class="item-sparkle s2">💫</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <h4>Bow-tiful Ribbons</h4>
+          <p>Silky ribbons for every outfit &amp; mood</p>
+          <button class="btn btn-heart">♥ Adopt Me</button>
+        </div>
+        <div class="item-tag hot">HOT</div>
+      </div>
+    </div>
+    <div class="collection-item">
+      <div class="item-inner glass-card">
+        <div class="item-image">
+          <div class="item-placeholder">
+            <span class="item-emoji">💍</span>
+            <div class="item-sparkle s1">✨</div>
+            <div class="item-sparkle s2">💫</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <h4>Pearl Princess</h4>
+          <p>Shimmering pearl accessories collection</p>
+          <button class="btn btn-heart">♥ Adopt Me</button>
+        </div>
+      </div>
+    </div>
+    <div class="collection-item">
+      <div class="item-inner glass-card">
+        <div class="item-image">
+          <div class="item-placeholder">
+            <span class="item-emoji">🍓</span>
+            <div class="item-sparkle s1">✨</div>
+            <div class="item-sparkle s2">💫</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <h4>Strawberry Dream</h4>
+          <p>Sweet strawberry-inspired trinkets</p>
+          <button class="btn btn-heart">♥ Adopt Me</button>
+        </div>
+        <div class="item-tag">CUTE</div>
+      </div>
+    </div>
+    <div class="collection-item">
+      <div class="item-inner glass-card">
+        <div class="item-image">
+          <div class="item-placeholder">
+            <span class="item-emoji">🧁</span>
+            <div class="item-sparkle s1">✨</div>
+            <div class="item-sparkle s2">💫</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <h4>Cupcake Cuties</h4>
+          <p>Miniature dessert-themed charms</p>
+          <button class="btn btn-heart">♥ Adopt Me</button>
+        </div>
+      </div>
+    </div>
+    <div class="collection-item">
+      <div class="item-inner glass-card">
+        <div class="item-image">
+          <div class="item-placeholder">
+            <span class="item-emoji">🦢</span>
+            <div class="item-sparkle s1">✨</div>
+            <div class="item-sparkle s2">💫</div>
+          </div>
+        </div>
+        <div class="item-info">
+          <h4>Lace &amp; Pearls</h4>
+          <p>Delicate lace-inspired jewelry set</p>
+          <button class="btn btn-heart">♥ Adopt Me</button>
+        </div>
+        <div class="item-tag hot">HOT</div>
+      </div>
+    </div>
+  </div>
+  <div class="scallop-border"></div>
+</section>
+
+<!-- Gallery Section -->
+<section class="gallery" id="gallery">
+  <div class="section-header">
+    <div class="section-ribbon">
+      <span class="ribbon-end">🎀</span>
+      <h2 class="section-title">Dreamy Gallery</h2>
+      <span class="ribbon-end">🎀</span>
+    </div>
+    <p class="section-subtitle">✧ Peek into our sparkly wonderland ✧</p>
+    <div class="section-divider">
+      <span>♥</span><span>‧</span><span>♥</span><span>‧</span><span>♥</span>
+    </div>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item gallery-tall">
+      <div class="gallery-inner">
+        <span class="gallery-emoji">🏰</span>
+        <span class="gallery-label">Magic Castle</span>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-inner">
+        <span class="gallery-emoji">🌸</span>
+        <span class="gallery-label">Cherry Garden</span>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-inner">
+        <span class="gallery-emoji">💒</span>
+        <span class="gallery-label">Princess Room</span>
+      </div>
+    </div>
+    <div class="gallery-item gallery-wide">
+      <div class="gallery-inner">
+        <span class="gallery-emoji">🎠</span>
+        <span class="gallery-label">Carousel Dreams</span>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-inner">
+        <span class="gallery-emoji">👗</span>
+        <span class="gallery-label">Coquette Dress</span>
+      </div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-inner">
+        <span class="gallery-emoji">🦋</span>
+        <span class="gallery-label">Butterfly Garden</span>
+      </div>
+    </div>
+  </div>
+  <div class="scallop-border"></div>
+</section>
+
+<!-- Diary Section -->
+<section class="diary" id="diary">
+  <div class="section-header">
+    <div class="section-ribbon">
+      <span class="ribbon-end">🎀</span>
+      <h2 class="section-title">Sparkle Diary</h2>
+      <span class="ribbon-end">🎀</span>
+    </div>
+    <p class="section-subtitle">✧ Sweet thoughts from our magical journal ✧</p>
+    <div class="section-divider">
+      <span>♥</span><span>‧</span><span>♥</span><span>‧</span><span>♥</span>
+    </div>
+  </div>
+  <div class="diary-grid">
+    <article class="diary-entry glass-card">
+      <div class="entry-date">
+        <span class="date-icon">📅</span> June 9, 2026
+      </div>
+      <div class="entry-sticker">🌸</div>
+      <h3>Today's Sparkle Forecast ✨</h3>
+      <p>Woke up feeling extra sparkly today! The sun is shining, the birds are singing, and my strawberry milk tastes especially sweet. Remember to add a little magic to everything you do today~</p>
+      <div class="entry-mood">
+        <span>Mood:</span>
+        <span>💖</span><span>💖</span><span>💖</span><span>💖</span><span>💖</span>
+      </div>
+      <div class="entry-footer">
+        <button class="btn btn-tiny">♥ Love</button>
+        <span class="entry-hearts">234 💕</span>
+      </div>
+    </article>
+    <article class="diary-entry glass-card">
+      <div class="entry-date">
+        <span class="date-icon">📅</span> June 8, 2026
+      </div>
+      <div class="entry-sticker">🧁</div>
+      <h3>New Cupcake Recipe! 🧁</h3>
+      <p>I tried a new strawberry-vanilla swirl cupcake recipe and it turned out SO cute! Topped with pink buttercream, heart sprinkles, and a tiny bow. Will share the recipe soon~</p>
+      <div class="entry-mood">
+        <span>Mood:</span>
+        <span>💖</span><span>💖</span><span>💖</span><span>💖</span><span>💖</span>
+      </div>
+      <div class="entry-footer">
+        <button class="btn btn-tiny">♥ Love</button>
+        <span class="entry-hearts">567 💕</span>
+      </div>
+    </article>
+    <article class="diary-entry glass-card">
+      <div class="entry-date">
+        <span class="date-icon">📅</span> June 7, 2026
+      </div>
+      <div class="entry-sticker">🐰</div>
+      <h3>Bunny Friend Update 🐰</h3>
+      <p>My plushie bunny collection grew by two today! Found the softest pastel pink and lavender bunnies at the cutest little shop. They're already best friends with the others~</p>
+      <div class="entry-mood">
+        <span>Mood:</span>
+        <span>💖</span><span>💖</span><span>💖</span><span>💖</span><span>💖</span>
+      </div>
+      <div class="entry-footer">
+        <button class="btn btn-tiny">♥ Love</button>
+        <span class="entry-hearts">890 💕</span>
+      </div>
+    </article>
+  </div>
+  <div class="scallop-border"></div>
+</section>
+
+<!-- Contact Section -->
+<section class="contact" id="contact">
+  <div class="section-header">
+    <div class="section-ribbon">
+      <span class="ribbon-end">🎀</span>
+      <h2 class="section-title">Send Love Letters</h2>
+      <span class="ribbon-end">🎀</span>
+    </div>
+    <p class="section-subtitle">✧ We'd love to hear from you, darling ✧</p>
+    <div class="section-divider">
+      <span>♥</span><span>‧</span><span>♥</span><span>‧</span><span>♥</span>
+    </div>
+  </div>
+  <div class="contact-wrapper">
+    <form class="contact-form glass-card" id="contactForm">
+      <div class="form-group">
+        <label>Your Name 💝</label>
+        <input type="text" placeholder="Princess Peach..." required>
+      </div>
+      <div class="form-group">
+        <label>Your Email 💌</label>
+        <input type="email" placeholder="angel@sparkle.palace" required>
+      </div>
+      <div class="form-group">
+        <label>Your Message 💬</label>
+        <textarea rows="4" placeholder="Tell me something magical..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-macaron btn-pink btn-full">
+        <span class="btn-icon">💌</span> Send with Love
+        <span class="btn-sparkle">✨</span>
+      </button>
+    </form>
+    <div class="contact-decor">
+      <div class="contact-mascot">🧸</div>
+      <div class="contact-mascot">🐰</div>
+      <div class="contact-mascot">🐱</div>
+      <div class="contact-hearts">
+        <span>💕</span><span>💖</span><span>💗</span><span>💝</span><span>💕</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-ribbon"></div>
+  <div class="footer-content">
+    <div class="footer-col">
+      <h4>🌸 Sparkle Palace</h4>
+      <p>Making the world cuter, one sparkle at a time ✨💖</p>
+      <div class="footer-socials">
+        <a href="#" class="social-icon">💕</a>
+        <a href="#" class="social-icon">🌸</a>
+        <a href="#" class="social-icon">💌</a>
+        <a href="#" class="social-icon">🎀</a>
+        <a href="#" class="social-icon">⭐</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>🧁 Quick Links</h4>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#collection">Collection</a>
+      <a href="#gallery">Gallery</a>
+    </div>
+    <div class="footer-col">
+      <h4>💖 More Magic</h4>
+      <a href="#diary">Sparkle Diary</a>
+      <a href="#contact">Love Letters</a>
+      <a href="#">FAQ</a>
+      <a href="#">Privacy</a>
+    </div>
+    <div class="footer-col">
+      <h4>🎀 Stay Sparkly</h4>
+      <p>Subscribe to our newsletter for magical updates!</p>
+      <div class="footer-subscribe">
+        <input type="email" placeholder="Your email...">
+        <button class="btn btn-tiny">♥</button>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-hearts">
+      <span>💕</span><span>💖</span><span>💗</span><span>💝</span><span>💕</span>
+    </div>
+    <p>© 2026 Sparkle Dream Palace ✨ Made with love &amp; sparkles 💖🌸🎀</p>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button class="back-to-top" id="backToTop" title="Back to top">🌸</button>
+
+<!-- Floating Hearts Container -->
+<div class="floating-hearts" id="floatingHearts"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
